@@ -1,4 +1,11 @@
 Welcome to the chat-application wiki!
+# OVEVIEW
+###The LAN chat application which we have implemented contain following things :-
+####1. LOGIN
+####2. CHAT
+####3. JOIN CHAT ROOM
+####4. UPLOAD FILE
+####5. DOWNLOAD FILE
 # Project members 
 ## Sabrina Hayat 
 ## Yasna Popal
