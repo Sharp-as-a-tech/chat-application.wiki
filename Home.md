@@ -8,7 +8,7 @@ Welcome to the chat-application wiki!
 ### 5. DOWNLOAD FILE
 # Project members 
 ## Sabrina Hayat 
-## Yasna Popal
+## bi bi Yasna Popal
 ## Zahida safi
 ## SoHiala NekHat
 ## Adela Amani 
