@@ -31,7 +31,9 @@ Welcome to the chat-application wiki!
 
 Iinformation About our this project!
 
+
 INTORDUCTION 
+
 The growth of the Internet has led to new and faster forms of communication. 
 There are now programs that allow users to communicate in real-time with one or 
 more people. These instant messaging tools are commonly referred to 
